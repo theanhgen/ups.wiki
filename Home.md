@@ -3,6 +3,9 @@ Welcome to the ups wiki!
 # UPS CORP
 Projekt který se zaměřuje na sledování užití UPS bytu, pomocí několika jednoduchých nástrojů, jako je RFID čtečka či v budoucnu phybový detektor. Je cílem, aby prostředí mělo možnost dát o “sobě” vědět, jak moc se používá, za účelem zlepšení a řešení. Dát prostředí vidění, sluch a hmat (u tohohle si nejsem jist jsem tím myslel). Možná, pokud bude i možnost v budoucnu přidat chuť a čich.
 
+## UPS USER
+uživatel = člověk, který vlastní USP CORP kartičku
+
 ## K ANÁLY
 kanály, kterými lze komunikovat. Vnitřní a Externí.
 
@@ -16,7 +19,10 @@ stránky, které budou obecné informace o užívání bytu. např. kolikrát by
 veškeré zpracování dat, které se zaznamenají do jednotlivých modulů.
 
 ### UPS ANAL
-aka UPS ANALYTICS. Analýza dat, které jsou nasbírané z podpůrných modůlu, které se postupně naimplementují do UPS bytu. grafy
+aka UPS ANALYTICS. Analýza dat, které jsou nasbírané z podpůrných modůlu, které se postupně naimplementují do UPS bytu. grafy. Zde by měli být veškeré nástoroje na analýzu dat, které by ten byt mohl vyprodukovat. Zatím máme 3 grafické zobrazení dat.
+- ups pie (koláčový graf každého uživatele s poměřem IN v OUT)
+- ups bar (sloupcový graf srovnání všech uživatelů UPS)
+- ups bar count (sloupcový graf na počet IN a OUT, tenhle je takový zbytečný, pokud není v kontextu s dalšími)
 
 ### UPS DATA
 databáze, která obahuje veškeré logy, které půjdou z modulu
