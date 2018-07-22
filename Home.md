@@ -1,10 +1,6 @@
-Welcome to the ups wiki!
-
 # UPS CORP
 Projekt který se zaměřuje na sledování užití UPS bytu, pomocí několika jednoduchých nástrojů, jako je RFID čtečka či v budoucnu phybový detektor. Je cílem, aby prostředí mělo možnost dát o “sobě” vědět, jak moc se používá, za účelem zlepšení a řešení. Dát prostředí vidění, sluch a hmat (u tohohle si nejsem jist jsem tím myslel). Možná, pokud bude i možnost v budoucnu přidat chuť a čich.
-
-## UPS USER
-uživatel = člověk, který vlastní USP CORP kartičku
+- nyní sídlíme v Praze, nevíme co bude dál, zda se nám prodlouží smlouva nebo ne. Mění se chování člověka na základě toho kde bydlí?
 
 ## K ANÁLY
 kanály, kterými lze komunikovat. Vnitřní a Externí.
@@ -19,21 +15,30 @@ stránky, které budou obecné informace o užívání bytu. např. kolikrát by
 veškeré zpracování dat, které se zaznamenají do jednotlivých modulů.
 
 ### UPS ANAL
-aka UPS ANALYTICS. Analýza dat, které jsou nasbírané z podpůrných modůlu, které se postupně naimplementují do UPS bytu. grafy. Zde by měli být veškeré nástoroje na analýzu dat, které by ten byt mohl vyprodukovat. Zatím máme 3 grafické zobrazení dat.
-- ups pie (koláčový graf každého uživatele s poměřem IN v OUT)
-- ups bar (sloupcový graf srovnání všech uživatelů UPS)
-- ups bar count (sloupcový graf na počet IN a OUT, tenhle je takový zbytečný, pokud není v kontextu s dalšími)
+aka UPS ANALYTICS. Analýza dat, které jsou nasbírané z podpůrných modůlu, které se postupně naimplementují do UPS bytu. grafy
+#### UPS IN/OUT pie chart
+tenhle graf znázorňuje kolik času stráví člověk venku a uvnitř
+#### UPS BAR chart
+srovnání všech obyvatelů UPS, větně hostů
+#### UPS IN/OUT count
+počet zalogovaných IN a OUT od začátku
+#### UPS HEATMAP IN
+heatmapa, která ukazuje kdy si člověk loguje domů aukazuje nejvyšší aktivitu příchodů
+#### UPS PERSONAL HEATMAP IN
+personální heatmapa, která ukazuji aktivitu uživatele v dnech a rozdělena na hodinové úseky příchodů
 
 ### UPS DATA
 databáze, která obahuje veškeré logy, které půjdou z modulu
+- toho stále nedokáži nějak uchopit
 
 ## MODULY
-
+časy jsou velmi obecné, protože dokáži jen trackovat kdy se člověk pípne a nikoliv už jeho aktivitu v rámci bytu, takže čas, kdy je člověk IN obsahuje velkou část, kdy také spí. Doposud nejsou další moduly aktivní, aby se dalo říci více informací o tom, co člověk dělá v tom bytě.
 ### UPS IN/OUT
 logování příchodu a odchodu člověka
 
 - každý člen má UPS CARD a tou se může pípat u vstupu do bytu. zaznamenává se vstupní či odchozí čas
 - později použít lepší řešení než je RFID karta a RFID čtečka. možná RFID brána? :D
+- je otravné se pořád logovat kartičkou, je potřeba lepší řešení
 
 ### UPS POOP
 prvně kumulativní čas použití WC, později bude POOP SCORE. Každý bude mít logovanej čas na sebe a bude se logovat. první místo bude mít titul **POOP LORD**.
